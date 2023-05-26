@@ -131,6 +131,17 @@ https://github.com/VatsalShah5/CloudTrade/assets/50176907/88947310-7840-4bc0-aa2
 # Contributions and License.
 This project is open to contributions. Feel free to fork the repository, make improvements, and submit pull requests. If you use this project as a reference or base for your own work, kindly give credit to the original creator.
 # Contact Information
-For any inquiries or collaborations related to the project, you can reach out to me through my social media platform:
- - <img src="https://img.shields.io/github/VatsalShah5?style=social">
- - <img src="https://img.shields.io/twitter/follow/realKhopDi?style=social">
+For any inquiries or collaborations related to the project, you can reach out to me through my social media profile:<br>
+<br>
+<a href="https://www.instagram.com/real.khopdi/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a><br>
+<br>
+<a href="https://twitter.com/realKhopDi">
+<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"></a><br>
+<br>
+<a href="https://www.facebook.com/VatsalShah55">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"><br>
+<br>
+<a href="https://www.linkedin.com/in/vatsal-shah-297332175/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"><br>
+<br>
